@@ -58,7 +58,7 @@ Estudiante de **7.º ciclo de Ingeniería Estadística Informática en la UNALM*
 ## 🏅 Logros
 
 - 🥇 **1.er puesto** en el ciclo 2026-I · 🥈 **2.º puesto** en el ciclo 2025-I · cuadro de honor en los demás ciclos.
-- 🏆 **Ganador · Hackatón CoAfina 2026 (Reto 5: AmbientIA)** (equipo Ciclón de datos).
+- 🥈 **2.º puesto · Hackatón CoAfina 2026 (Reto 5: AmbientIA)** (equipo Ciclón de datos).
 - 🚀 **Semifinalista · Data League 2026 (Reto 1: Radar de Crédito)** (equipo Los Hipergalácticos, ROC-AUC = `0.725772` en Kaggle).
 - 🏆 **Mención Honorífica** en la **Hackatón CoAfina 2025** (equipo EcoStats).
 - 💡 **Hackathon BCP, tercera edición** (2026): certificado de participación por una solución de empleabilidad y participación ciudadana para jóvenes.
@@ -85,7 +85,7 @@ Puedes ver todos los certificados en mi [portafolio](https://orsaki.github.io/).
 
 ## 🚀 Proyectos destacados
 
-### 🏆 [AmbientIA · Ganador Hackatón CoAfina 2026 (Reto 5)](https://github.com/Orsaki/Ciclon-de-datos)
+### 🥈 [AmbientIA · 2.º puesto Hackatón CoAfina 2026 (Reto 5)](https://github.com/Orsaki/Ciclon-de-datos)
 Plataforma web que conecta **32,854 comunidades** de América Latina y el Caribe para encontrar comunidades gemelas con PCA, K-Means y distancia de Gower ponderada, más el asistente por voz Molinerito (Gemma 4).
 `Python` `PCA & K-Means` `Gower` `Node.js` `Cloudflare` · [Ver web en vivo](https://ambientia-coafina.pages.dev/)
 
