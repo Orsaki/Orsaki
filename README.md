@@ -23,8 +23,8 @@ Estudiante de **7.º ciclo de Ingeniería Estadística Informática en la UNALM*
 
 | 🥇 | 📚 | 📊 | 🏆 |
 |:---:|:---:|:---:|:---:|
-| **1.er puesto** | **7.º ciclo** | **30M+ registros** | **2 hackatones** |
-| Ciclo 2026-I | Estadística Informática · UNALM | analizados en prácticas | CoAfina y BCP |
+| **1.er puesto** | **7.º ciclo** | **30M+ registros** | **4 hackatones** |
+| Ciclo 2026-I | Estadística Informática · UNALM | analizados en prácticas | CoAfina 2025/2026, BCP y Data League |
 
 </div>
 
@@ -58,6 +58,8 @@ Estudiante de **7.º ciclo de Ingeniería Estadística Informática en la UNALM*
 ## 🏅 Logros
 
 - 🥇 **1.er puesto** en el ciclo 2026-I · 🥈 **2.º puesto** en el ciclo 2025-I · cuadro de honor en los demás ciclos.
+- 🏆 **Ganador · Hackatón CoAfina 2026 (Reto 5: AmbientIA)** (equipo Ciclón de datos).
+- 🚀 **Semifinalista · Data League 2026 (Reto 1: Radar de Crédito)** (equipo Los Hipergalácticos, ROC-AUC = `0.725772` en Kaggle).
 - 🏆 **Mención Honorífica** en la **Hackatón CoAfina 2025** (equipo EcoStats).
 - 💡 **Hackathon BCP, tercera edición** (2026): certificado de participación por una solución de empleabilidad y participación ciudadana para jóvenes.
 - 🔬 **Subvención para semilleros de investigación UNALM**, XIV Convocatoria 2025: apoyo en un modelo de regresión logística sobre un caso real.
@@ -83,14 +85,25 @@ Puedes ver todos los certificados en mi [portafolio](https://orsaki.github.io/).
 
 ## 🚀 Proyectos destacados
 
-<!-- Cuando tengas proyectos, agrégalos con este formato:
+### 🏆 [AmbientIA · Ganador Hackatón CoAfina 2026 (Reto 5)](https://github.com/Orsaki/Ciclon-de-datos)
+Plataforma web que conecta **32,854 comunidades** de América Latina y el Caribe para encontrar comunidades gemelas con PCA, K-Means y distancia de Gower ponderada, más el asistente por voz Molinerito (Gemma 4).
+`Python` `PCA & K-Means` `Gower` `Node.js` `Cloudflare` · [Ver web en vivo](https://ambientia-coafina.pages.dev/)
 
-### 🔹 [Nombre del proyecto](https://github.com/Orsaki/nombre-repo)
-Descripción corta del proyecto.
-`Python` `SQL` `R`
--->
+### 🚀 [Radar de Crédito · Semifinalista Data League 2026 (Reto 1)](https://github.com/Orsaki/hipergalacticos_data_league)
+Modelo de propensión a crédito de consumo (**ROC-AUC = `0.725772`** en Kaggle) con ensamble de LightGBM, XGBoost, CatBoost y regresión spline, más tablero comercial con TreeSHAP.
+`Python` `LightGBM` `XGBoost` `CatBoost` `TreeSHAP`
 
-*Próximamente...* 🛠️
+### 🌳 [Predicción de reincidencia penal · Árboles de decisión (CART)](https://github.com/Orsaki/ARBOLES-DE-DECISION---MACHINE-LEARNING)
+Modelo CART con datos desbalanceados (Parole, Pensilvania). Compara 9 estrategias de balanceo con GridSearchCV; detecta 13 de 16 reincidencias en test (recall 81.25 %).
+`Python` `CART` `GridSearchCV`
+
+### 🩺 [Diagnóstico de diabetes · KNN ponderado](https://github.com/Orsaki/KNN---MACHINE-LEARNING)
+Clasificador KNN (Pima Indians Diabetes) con imputación MICE y balanceo SMOTE + ENN; detecta 44 de 54 casos en test (recall 81.48 %).
+`Python` `KNN` `MICE` `SMOTE + ENN`
+
+### 📊 [EcoStats · Hackatón CoAfina 2025](https://github.com/Orsaki/Hackaton-CoAfina)
+Dashboard interactivo desarrollado con mi equipo, reconocido con mención honorífica.
+`Python` `Streamlit` `Pandas` `Altair`
 
 ---
 
@@ -99,4 +112,3 @@ Descripción corta del proyecto.
 ⭐ ¿Buscas un perfil analítico para tu equipo? [Escríbeme](mailto:daniel.orsaki@gmail.com) o descarga mi [CV](https://orsaki.github.io/assets/cv.pdf)
 
 </div>
-
